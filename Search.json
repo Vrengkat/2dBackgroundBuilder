@@ -1,0 +1,66 @@
+[
+  {
+    "name": "House",
+    "Searches": "House, Home, Building, Real Estate, Property, Residence, Shelter, Dwelling, Abode, Habitat"
+  },
+  {
+    "name": "Tree",
+    "Searches": "Tree, Plant, Nature, Forest, Wood, Branch, Leaf, Trunk, Canopy, Grove"
+  },
+  {
+    "name": "bulb",
+    "Searches": "Bulb, Light, Lamp, Illumination, Fixture, Bulb, Light, Lamp, Illumination, Fixture"
+  },
+  {
+    "name": "TV",
+    "Searches": "TV, Television, Set, Screen, Display, Monitor, Receiver, Encoder, Decoder, Transmitter"
+  },
+  {
+    "name": "Portrait",
+    "Searches": "Portrait, Image, Photo, Painting, Art, Figure, Human, Person, Face, Likeness"
+  },
+  {
+    "name": "Curtain",
+    "Searches": "Curtain, Fabric, Textile, Window, Door, Blind, Shade, Screen, Partition, Barrier"
+  },
+  {
+    "name": "Pot",
+    "Searches": "Pot, Container, Vessel, Bowl, Jar, Crate, Box, Sack, Bag, Pouch"
+  },
+  {
+    "name": "Barrel",
+    "Searches": "Barrel, Cask, Vessel, Container, Jar, Crate, Box, Sack, Bag, Pouch"
+  },
+  {
+    "name": "Cloud",
+    "Searches": "Cloud, Sky, Atmosphere, Weather, Precipitation, Rain, Snow, Haze, Fog, Mist"
+  },
+  {
+    "name": "Rock",
+    "Searches": "Rock, Stone, Mineral, Earth, Soil, Ground, Terrain, Landscape, Geology, Formation"
+  },
+  {
+    "name": "Mountain",
+    "Searches": "Mountain, Hill, Peak, Summit, Slope, Ridge, Cliff, Escarpment, Bluff, Outcrop"
+  },
+  {
+    "name": "Carpet",
+    "Searches": "Carpet, Rug, Floor, Textile, Fabric, Material, Surface, Coverage, Padding, Insulation"
+  },
+  {
+    "name": "Ground",
+    "Searches": "Ground, Soil, Earth, Terrain, Landscape, Surface, Area, Region, Zone, Sector"
+  },
+  {
+    "name": "Sky",
+    "Searches": "Sky, Atmosphere, Weather, Cloud, Sun, Moon, Stars, Night, Day, Horizon"
+  },
+  {
+    "name": "Sun",
+    "Searches": "Sun, Star, Celestial, Body, Light, Energy, Heat, Day, Solar, Radiant"
+  },
+  {
+    "name": "Candle",
+    "Searches": "Candle, Light, Flame, Wax, Wick, Illumination, Fixture, Bulb, Light, Lamp"
+  }
+]
